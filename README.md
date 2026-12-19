@@ -55,3 +55,7 @@ Simon-Says-Game/
 💻 Project Type
 
 Frontend Web Development Project
+
+## 📸 Game Screenshot
+
+![Simon Says Game](game-screenshot.png)
